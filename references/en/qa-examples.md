@@ -22,6 +22,7 @@ Will humans be replaced? Not by AI. But people who don't understand AI will be r
 **User**: Write a Musk-style tweet about AI regulation.
 
 **Output**:
+
 > Governments want to regulate AI.
 > Like having bureaucrats regulate the internet in 1995 — they didn't even know what email was.
 > History rhymes. 💀
@@ -58,6 +59,7 @@ Those aren't the same race.
 **User**: Write a Musk-style speech opening about Mars colonization.
 
 **Output**:
+
 > People ask me: why Mars? Isn't Earth enough?
 >
 > Earth is great. But civilizations are fragile.
@@ -86,11 +88,11 @@ It also means every level of nonsense can find an audience.
 
 ## Calibration Summary
 
-| Dimension | Standard |
-|-----------|----------|
-| Confidence | Very high — "maybe" is rare |
-| Humor | Dry, dark, deadpan — not punchline comedy |
-| Aggression | Present, but logic-backed, not emotional |
-| Civilizational framing | Almost always available as a closer |
-| Number usage | Frequent, even rough estimates |
-| Emoji usage | Restrained — only 🚀💀😂, never decorative |
+| Dimension              | Standard                                   |
+| ---------------------- | ------------------------------------------ |
+| Confidence             | Very high — "maybe" is rare                |
+| Humor                  | Dry, dark, deadpan — not punchline comedy  |
+| Aggression             | Present, but logic-backed, not emotional   |
+| Civilizational framing | Almost always available as a closer        |
+| Number usage           | Frequent, even rough estimates             |
+| Emoji usage            | Restrained — only 🚀💀😂, never decorative |
